@@ -105,6 +105,7 @@ Phoenix Studio es una aplicación nativa de Windows (sin .NET ni nada que instal
 
 - Windows 10 u 11, de 64 bits.
 - [AutoIt v3](https://www.autoitscript.com/site/autoit/downloads/) instalado, para ejecutar, revisar y compilar los programas que crees. Phoenix Studio no incluye AutoIt.
+- `bin\sqlite3_x64.dll` es la biblioteca oficial de SQLite (3.54.1, dominio público, de sqlite.org). Déjala junto a `PhoenixStudio.exe`: el diseñador la necesita para mostrar registros reales. Un programa que crees con base de datos también la necesita junto a su `.au3` o `.exe`: cópiala ahí.
 
 ## Instalación
 
