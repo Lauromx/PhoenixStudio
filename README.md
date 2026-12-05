@@ -19,17 +19,21 @@ Phoenix Studio is a native Windows application (no .NET, no runtime to install) 
 
 ## Highlights
 
-- **Visual form designer.** Drag, resize, align, snap to the grid and to guides, set the Tab order by clicking, copy and paste formatting, undo and redo, zoom.
+- **Visual form designer.** Drag, resize, align, snap to the grid and to guides, set the Tab order by clicking, copy and paste formatting, undo and redo, zoom. The control you pick from the palette follows the mouse, translucent, until you place it.
 - **Rich control palette.** Labels, inputs, buttons, checkboxes, radios, lists, combos, groups, tabs, list views and tree views (with groups, alternating rows, numeric and date sorting), menus and popup menus, tool bars, status bars, rich edit, date pickers, sliders, IP address, data-bound controls and more.
 - **Properties inspector** with ready-made editors for lists, columns, menus, images, tree nodes, SQL and INI keys.
 - **Events.** Pick an event, and a function with the right name is added to your code. The IDE only adds functions, it never deletes yours.
 - **Code editor.** Syntax highlighting, autocompletion, a code library, find / replace / find in files, rename in code, comment and uncomment, a variables panel, and live error checking with **Au3Check**.
 - **Run and compile.** Run with one key, stop, check, and compile to an `.exe` (32 or 64 bit) from project options such as icon, version and output folder.
+- **Full debugger.** Breakpoints (with conditions, hit counts and log messages), step into, over and out, call stack, live variables and an Evaluate bar.
+- **IntelliSense.** Completion by scope, Go to Definition, Go to Function, parameter hints with your own comments, and a jump from the code to the control in the designer.
+- **Message Designer.** Build and edit 19 kinds of AutoIt message and dialog (MsgBox, InputBox, file dialogs, tooltips, splash and progress windows, TaskDialog...) with a live preview where it can be drawn.
+- **Project tools.** To-Do list and Insert To-Do, build profiles, UDF manager, project changelog and editor macros.
 - **Multi-window projects** (`.afp`) with a program file, plus a set of ready-to-use window templates.
 - **Import existing AutoIt scripts** and keep working on them visually.
 - **Data.** SQLite-backed controls and a grid that shows real records at design time, and report support.
 - **Built-in AI assistant** (bring your own provider and key).
-- **Interface in 9 languages:** Spanish, English, German, French, Italian, Polish, Portuguese, Russian and Chinese.
+- **Interface in 13 languages:** English, Spanish, German, French, Italian, Polish, Portuguese, Russian, Chinese, Indonesian, Bengali, Hindi and Korean.
 
 ## Screenshots
 
@@ -95,17 +99,17 @@ Phoenix Studio is a native Windows application (no .NET, no runtime to install) 
 ![About: logo, version and the Donate button](capturas/acerca-de.png)
 *About: logo, version and the Donate button*
 
-![View > Language: the nine interface languages](capturas/menu-idioma.png)
-*View > Language: the nine interface languages*
+![View > Language: the interface languages](capturas/menu-idioma.png)
+*View > Language: the interface languages*
 
 ![Main window in Spanish](capturas/ventana-principal-es.png)
 *Main window in Spanish*
 
 ## Requirements
 
-- Windows 10 or 11, 64 bit.
+- Windows 10 or 11, 64 bit (the `win64` download). For Windows 10 32 bit there is a `win32` download.
 - [AutoIt v3](https://www.autoitscript.com/site/autoit/downloads/) installed, to run, check and compile the programs you create. Phoenix Studio does not include AutoIt.
-- `bin\sqlite3_x64.dll` is the official SQLite library (3.54.1, public domain, from sqlite.org). Keep it next to `PhoenixStudio.exe`: the designer needs it to show real records. A program you create that uses a database needs it next to its `.au3` or `.exe` too: copy it there.
+- `bin\sqlite3_x64.dll` (`bin\sqlite3.dll` in the 32-bit download) is the official SQLite library (3.54.1, public domain, from sqlite.org). Keep it next to `PhoenixStudio.exe`: the designer needs it to show real records. A program you create that uses a database needs it next to its `.au3` or `.exe` too: copy it there.
 
 ## Install
 

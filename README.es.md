@@ -19,17 +19,21 @@ Phoenix Studio es una aplicación nativa de Windows (sin .NET ni nada que instal
 
 ## Lo que ofrece
 
-- **Diseñador visual de formularios.** Arrastrar, redimensionar, alinear, ajustar a la cuadrícula y a las guías, definir el orden de Tab con clics, copiar formato, deshacer y rehacer, zoom.
+- **Diseñador visual de formularios.** Arrastrar, redimensionar, alinear, ajustar a la cuadrícula y a las guías, definir el orden de Tab con clics, copiar formato, deshacer y rehacer, zoom. El control que eliges en la paleta sigue al ratón, translúcido, hasta que lo colocas.
 - **Paleta de controles completa.** Etiquetas, cajas de texto, botones, casillas, radios, listas, combos, grupos, pestañas, ListView y TreeView (con grupos, filas alternadas y orden numérico y por fecha), menús y menús emergentes, barras de herramientas y de estado, RichEdit, fechas, deslizadores, IP, controles de datos y más.
 - **Inspector de propiedades** con editores listos para listas, columnas, menús, imágenes, nodos de árbol, SQL y claves INI.
 - **Eventos.** Eliges un evento y se agrega al código una función con el nombre correcto. El IDE solo agrega funciones, nunca borra las tuyas.
 - **Editor de código.** Resaltado de sintaxis, autocompletado, biblioteca de código, buscar, reemplazar y buscar en archivos, renombrar en el código, comentar y descomentar, panel de variables y revisión de errores en vivo con **Au3Check**.
 - **Ejecutar y compilar.** Ejecutar con una tecla, detener, revisar y compilar a `.exe` (32 o 64 bits), con opciones de proyecto como icono, versión y carpeta de salida.
+- **Depurador completo.** Puntos de interrupción (con condición, contador y registro), paso a paso (entrar, pasar y salir), pila de llamadas, variables en vivo y barra para evaluar.
+- **IntelliSense.** Completado según el ámbito, Ir a la definición, Ir a la función, ayuda de parámetros con tus comentarios y salto del código al control del diseñador.
+- **Diseñador de mensajes.** Crea y edita 19 clases de mensajes y diálogos de AutoIt (MsgBox, InputBox, diálogos de archivo, globos, ventanas de espera y progreso, TaskDialog...) con vista previa donde se puede dibujar.
+- **Herramientas de proyecto.** Lista de pendientes e insertar pendiente, perfiles de compilación, gestor de UDF, registro de cambios del proyecto y macros del editor.
 - **Proyectos de varias ventanas** (`.afp`) con programa principal, y plantillas de ventanas listas para usar.
 - **Importa scripts de AutoIt existentes** y sigue trabajando en ellos de forma visual.
 - **Datos.** Controles con SQLite y una rejilla que muestra registros reales al diseñar, con soporte de reportes.
 - **Asistente de IA integrado** (con tu propio proveedor y tu clave).
-- **Interfaz en 9 idiomas:** español, inglés, alemán, francés, italiano, polaco, portugués, ruso y chino.
+- **Interfaz en 13 idiomas:** español, inglés, alemán, francés, italiano, polaco, portugués, ruso, chino, indonesio, bengalí, hindi y coreano.
 
 ## Capturas
 
@@ -95,17 +99,17 @@ Phoenix Studio es una aplicación nativa de Windows (sin .NET ni nada que instal
 ![Acerca de: logo, versión y botón de donar](capturas/acerca-de.png)
 *Acerca de: logo, versión y botón de donar*
 
-![Ver > Idioma: los nueve idiomas de la interfaz](capturas/menu-idioma.png)
-*Ver > Idioma: los nueve idiomas de la interfaz*
+![Ver > Idioma: los idiomas de la interfaz](capturas/menu-idioma.png)
+*Ver > Idioma: los idiomas de la interfaz*
 
 ![Ventana principal en español](capturas/ventana-principal-es.png)
 *Ventana principal en español*
 
 ## Requisitos
 
-- Windows 10 u 11, de 64 bits.
+- Windows 10 u 11, de 64 bits (descarga `win64`). Para Windows 10 de 32 bits está la descarga `win32`.
 - [AutoIt v3](https://www.autoitscript.com/site/autoit/downloads/) instalado, para ejecutar, revisar y compilar los programas que crees. Phoenix Studio no incluye AutoIt.
-- `bin\sqlite3_x64.dll` es la biblioteca oficial de SQLite (3.54.1, dominio público, de sqlite.org). Déjala junto a `PhoenixStudio.exe`: el diseñador la necesita para mostrar registros reales. Un programa que crees con base de datos también la necesita junto a su `.au3` o `.exe`: cópiala ahí.
+- `bin\sqlite3_x64.dll` (`bin\sqlite3.dll` en la descarga de 32 bits) es la biblioteca oficial de SQLite (3.54.1, dominio público, de sqlite.org). Déjala junto a `PhoenixStudio.exe`: el diseñador la necesita para mostrar registros reales. Un programa que crees con base de datos también la necesita junto a su `.au3` o `.exe`: cópiala ahí.
 
 ## Instalación
 
