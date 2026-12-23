@@ -107,7 +107,7 @@ Phoenix Studio es una aplicación nativa de Windows (sin .NET ni nada que instal
 
 ## Requisitos
 
-- Windows 10 u 11, de 64 bits (descarga `win64`). Para Windows 10 de 32 bits está la descarga `win32`. Para pantallas 4K o con escala alta está la descarga `win64-4K`: el mismo programa, nítido a la resolución real de tu pantalla.
+- Windows 10 u 11, de 64 bits (descarga `win64`). Para Windows 10 de 32 bits está la descarga `win32`. En pantallas 4K o con escala alta el mismo programa puede dibujarse nítido a la resolución real de tu pantalla: **Ver > Vista nítida (pantallas de alta resolución)**, o el aviso verde de la pantalla de inicio.
 - [AutoIt v3](https://www.autoitscript.com/site/autoit/downloads/) instalado, para ejecutar, revisar y compilar los programas que crees. Phoenix Studio no incluye AutoIt.
 - `bin\sqlite3_x64.dll` (`bin\sqlite3.dll` en la descarga de 32 bits) es la biblioteca oficial de SQLite (3.54.1, dominio público, de sqlite.org). Déjala junto a `PhoenixStudio.exe`: el diseñador la necesita para mostrar registros reales. Un programa que crees con base de datos también la necesita junto a su `.au3` o `.exe`: cópiala ahí.
 
